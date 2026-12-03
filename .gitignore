@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit – Geheimnisse nie hochladen (config.toml dagegen schon)
+.streamlit/secrets.toml
+
+# Test- und Ergebnisdateien: koennen vertrauliche Inhalte enthalten
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.docx
+*_Abschrift.txt
+
+# System
+.DS_Store
+Thumbs.db

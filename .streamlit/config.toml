@@ -1,0 +1,11 @@
+[server]
+# Nur auf diesem Rechner erreichbar (nicht im Netzwerk)
+address = "localhost"
+port = 8501
+# Maximale Dateigroesse in MB (passend zu MAX_MB in app.py)
+maxUploadSize = 10
+
+[browser]
+# Keine Nutzungsstatistik an Streamlit senden
+gatherUsageStats = false
+serverAddress = "localhost"

@@ -1,0 +1,12 @@
+Handschrift-App (lokal)
+
+Einmalig:
+1. Python von python.org installieren (Haken bei "Add python.exe to PATH" setzen)
+2. In der Eingabeaufforderung: ollama pull qwen3-vl:8b
+3. installieren.bat doppelklicken
+
+Jedes Mal:
+- start.bat doppelklicken, im Browser Dokument hochladen.
+- Beenden: das schwarze Fenster schliessen.
+
+Grenzen aendern: MAX_SEITEN in app.py, maxUploadSize in .streamlit\config.toml
